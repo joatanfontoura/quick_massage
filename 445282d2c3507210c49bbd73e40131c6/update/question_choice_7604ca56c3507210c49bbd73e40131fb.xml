@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
-        <misc>0</misc>
         <order>1</order>
         <published_ref/>
         <question display_value="How long would you like your massage to be?">0df386d2c3507210c49bbd73e4013175</question>
-        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>joatan</sys_created_by>
         <sys_created_on>2025-10-02 12:40:04</sys_created_on>

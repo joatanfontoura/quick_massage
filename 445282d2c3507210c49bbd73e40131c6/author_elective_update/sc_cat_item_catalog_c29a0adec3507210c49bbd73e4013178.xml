@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Quick Massage Appointments">ca8a06dec3507210c49bbd73e40131b2</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 13:08:42</sys_created_on>
+        <sys_id>c29a0adec3507210c49bbd73e4013178</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Quick Massage Appointments</sys_name>
+        <sys_package display_value="Quick Massage" source="x_1540861_quick_0">445282d2c3507210c49bbd73e40131c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_c29a0adec3507210c49bbd73e4013178</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 13:08:42</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</application>
+        <file_path/>
+        <instance_id>11f092b61b4e4a1039a54089bd4bcb04</instance_id>
+        <instance_name>dev268834</instance_name>
+        <name>sc_cat_item_catalog_c29a0adec3507210c49bbd73e4013178</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Quick Massage Appointments">ca8a06dec3507210c49bbd73e40131b2</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>joatan</sys_created_by><sys_created_on>2025-10-02 13:08:42</sys_created_on><sys_id>c29a0adec3507210c49bbd73e4013178</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Quick Massage Appointments</sys_name><sys_package display_value="Quick Massage" source="x_1540861_quick_0">445282d2c3507210c49bbd73e40131c6</sys_package><sys_policy/><sys_scope display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</sys_scope><sys_update_name>sc_cat_item_catalog_c29a0adec3507210c49bbd73e4013178</sys_update_name><sys_updated_by>joatan</sys_updated_by><sys_updated_on>2025-10-02 13:08:42</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>-2000588561</payload_hash>
+        <record_name>Service Catalog.Quick Massage Appointments</record_name>
+        <reverted_from/>
+        <source>fd9ac6dec3507210c49bbd73e40131e8</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 13:08:42</sys_created_on>
+        <sys_id>469a0adec3507210c49bbd73e401317c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199a50a09860000001</sys_recorded_at>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 13:08:42</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>0a9a0ade5b507210ae1a4d7b132d607b</update_guid>
+        <update_guid_history>0a9a0ade5b507210ae1a4d7b132d607b:-2000588561</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Quick Massage Appointments">769a4adec3507210c49bbd73e40131bd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 13:08:45</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>1f51b04983a34508a7f6147fc414f2a4</sys_id>
+        <sys_metadata>c29a0adec3507210c49bbd73e4013178</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Quick Massage Appointments</sys_name>
+        <sys_package display_value="Quick Massage" source="x_1540861_quick_0">445282d2c3507210c49bbd73e40131c6</sys_package>
+        <sys_parent display_value="">ca8a06dec3507210c49bbd73e40131b2</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</sys_scope>
+        <sys_scope_delete display_value="">62c4484a24684c56aa29dd0675448149</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_c29a0adec3507210c49bbd73e4013178</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_c29a0adec3507210c49bbd73e4013178">469a0adec3507210c49bbd73e401317c</sys_update_version>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 13:08:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

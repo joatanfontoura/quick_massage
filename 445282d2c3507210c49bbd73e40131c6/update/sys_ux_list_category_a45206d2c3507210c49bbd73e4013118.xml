@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <configuration display_value="Creator Studio Workspace">ae8cff95779a311055f78f71ef5a99a6</configuration>
+        <description/>
+        <order>100</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 12:32:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a45206d2c3507210c49bbd73e4013118</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quick Massage Requests</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Quick Massage" source="x_1540861_quick_0">445282d2c3507210c49bbd73e40131c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</sys_scope>
+        <sys_update_name>sys_ux_list_category_a45206d2c3507210c49bbd73e4013118</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 12:32:33</sys_updated_on>
+        <title>Quick Massage Requests</title>
+    </sys_ux_list_category>
+</record_update>

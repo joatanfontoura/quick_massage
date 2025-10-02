@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description>Requests for Quick Massage</description>
+        <experience/>
+        <grid>48</grid>
+        <name>Quick Massage Requests</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 12:32:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>705206d2c3507210c49bbd73e4013133</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quick Massage Requests</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Quick Massage" source="x_1540861_quick_0">445282d2c3507210c49bbd73e40131c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Quick Massage">445282d2c3507210c49bbd73e40131c6</sys_scope>
+        <sys_update_name>par_dashboard_705206d2c3507210c49bbd73e4013133</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 12:32:34</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+</record_update>
